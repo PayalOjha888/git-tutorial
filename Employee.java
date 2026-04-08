@@ -1,6 +1,6 @@
 import java.util.Optional;
 
-public class Employee implements Cloneable{
+public class Employee{
     private String name;
     private String dept;
     private double salary;
@@ -42,16 +42,5 @@ public class Employee implements Cloneable{
                 ", dept='" + dept + '\'' +
                 ", salary=" + salary +
                 '}';
-    }
-
-    @Override
-    public Employee clone() {
-        try {
-            Employee clone = (Employee) super.clone();
-            // TODO: copy mutable state here, so the clone can't change the internals of the original
-            return clone;
-        } catch (CloneNotSupportedException e) {
-            throw new AssertionError();
-        }
     }
 }
